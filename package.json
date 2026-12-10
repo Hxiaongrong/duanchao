@@ -1,0 +1,14 @@
+{
+  "name": "duanchao",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "断潮 — 铁锚港区第一人称战术射击",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "python3 -m http.server 8080"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}
